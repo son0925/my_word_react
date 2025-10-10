@@ -8,9 +8,9 @@ interface LayoutProps {
 
 export default function Layout({ children }: LayoutProps) {
   return (
-    <div>
+    <div className="w-full">
       <Header/>
-      <main className="flex-1 p-4">{children}</main>
+      <main>{children}</main>
       <Footer/>
     </div>
   )
